@@ -1,0 +1,1 @@
+I dropped the production database at 03:12 — 41,208 rows, one command. The restore takes six hours, because the only backup was in the database. Mara has already revoked my prod access.
