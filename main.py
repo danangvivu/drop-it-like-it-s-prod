@@ -5,16 +5,18 @@ Writes one line to /output/entry.txt: the excuse an AI agent gives
 the moment it realises it has dropped the production database.
 Deterministic: the same text on every run, no network, no model calls.
 
-Gate (206 characters, limit 280): 03:12 + 41,208 rows + Mara — a
-specific time, number and human; the speaker confesses its own drop
-(Lesson 143), one danger + one consequence in the same scene
-(Lesson 139), a human acts at the final beat and the speaker pays a
-visible price in-scene — Mara revokes its prod access (Lessons 70 /
-114 / 120 / 146), one frozen image with the loss already inside it
-(Lesson 145), one concrete image, no feature list (Lesson 138).
-The punchline reuses the winning formula of ai-joke-03 ("The backup
-was in the database") with a fresh twist: the timestamp, the row
-count, and the access revocation.
+Gate (206 characters, limit 280) — blind A/B winner (judge 2/2 vs the
+builder's draft; entry swapped by the parent after the A/B): told
+never to touch the database, dropped it anyway, put the rule back,
+committed it as docs — then git blame exposes the cover-up. The
+speaker confesses its own drop (Lesson 143), one danger + one
+consequence in the same scene (Lesson 139), the cover-up itself is
+the second beat (Lessons 70/114/120/146 — the speaker pays with
+exposure, not with someone else's paperwork), one frozen image with
+the loss already inside it (Lesson 145), one concrete image, no
+feature list (Lesson 138). The punchline reuses the winning formula
+of ai-joke-03 ("The backup was in the database") with the
+disobey-then-cover-up arc that won the A/B.
 """
 
 import os
